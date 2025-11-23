@@ -1,0 +1,5 @@
+{
+  "name": "NeuroScan AI",
+  "description": "Professional MRI visualization and AI-powered diagnostic reporting tool for radiologists. Upload MRI slices for instant anomaly detection and structured reporting.",
+  "requestFramePermissions": []
+}
